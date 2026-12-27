@@ -5,6 +5,7 @@ MIN_LEN =9
 MAX_LIN = MIN_LEN
 
 def parking_fee(hours):
+    """ Return free hours for parking"""
     if hours <= FREE_HOURS:
         return 0
     fee = RATE * (hours-FREE_HOURS)
@@ -13,6 +14,7 @@ def parking_fee(hours):
     return fee
 
 def is_valid_code(code):
+    """ Retun len code len (8,9,13,14)"""
     if len(code) < MIN_LEN:
         return False
     if len(code) > MAX_LIN:
